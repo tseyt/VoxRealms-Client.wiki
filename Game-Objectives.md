@@ -1,4 +1,4 @@
-## Work Together
+# Work Together
 
 ## Kill the Gods
 
