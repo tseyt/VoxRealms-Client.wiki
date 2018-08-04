@@ -1,11 +1,11 @@
-# Work Together
+### Work Together
 
-## Kill the Gods
+### Kill the Gods
 
-## Collect the best equipment
+### Collect the best equipment
 
-## Max your stats
+### Max your stats
 
-## Defeat Vox
+### Defeat Vox
 
-## Become a Legend
+### Become a Legend
