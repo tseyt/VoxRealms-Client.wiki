@@ -5,5 +5,3 @@
 ### Game Objectives
 
 ### The Realm
-
-### Monsters
