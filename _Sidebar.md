@@ -1,4 +1,4 @@
-### (VoxRealms)https://github.com/tseyt/VoxRealms-Client/wiki/home
+### [VoxRealms](https://github.com/tseyt/VoxRealms-Client/wiki)
 
 ### Getting Started
 
